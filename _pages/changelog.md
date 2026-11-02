@@ -32,7 +32,7 @@ include_in_header: true
       </li>
       <li class="feature-release">
         <strong>⭐️ Service Charges 🚀</strong><br><br>
-        Simmer now supports service charges — extra fixed or percentage amounts added to a cart on specific weekdays or dates, for example public holidays or a weekend surcharge.<br>
+        Simmer now supports service charges, extra fixed or percentage amounts added to a cart on specific weekdays or dates, for example public holidays or a weekend surcharge.<br>
         Charges appear as a line item on the resulting Shopify order and on customer receipts, and can optionally have sales tax applied.
       </li>
       <li class="feature-release">
@@ -42,7 +42,19 @@ include_in_header: true
       </li>
       <li>
         <strong>Local printer improvements:</strong>
-        Local printing is now supported in Simmer: Quick Service, and each local printer can be set to <b>58mm</b> or <b>80mm</b> paper so receipts print at the full width of your roll. Printing is also more reliable, with clearer messages if a printer isn't available or a print attempt times out.
+        Local printing is now supported in Simmer: Quick Service, and each local printer can be set to <b>58mm</b> or <b>80mm</b> paper so tickets print at the full width of your roll. Printing is also more reliable, with clearer messages if a printer isn't available or a print attempt times out.
+      </li>
+      <li>
+        <strong>Printer status alerts:</strong>
+        The POS now shows a banner when a ticket printer needs attention, out of paper, cover open, paper jam, low paper, overheated or a print failure, so staff know straight away that a ticket was missed. Print errors are also recorded against each printer in the Simmer dashboard.
+      </li>
+      <li>
+        <strong>Stalled print recovery:</strong>
+        If a printer keeps failing to confirm the same tickets, Simmer now stops retrying endlessly and shows a banner naming the affected tickets, with a <b>Re-send</b> action to print the missing tickets in one tap.
+      </li>
+      <li>
+        <strong>Fewer duplicate and lost tickets:</strong>
+        Print jobs are now handed to each printer one ticket at a time, and a ticket that is still printing is held back from being sent again. This reduces duplicate prints and tickets skipped while a busy printer catches up.
       </li>
       <li>
         <strong>Product Grid Pagination:</strong>
