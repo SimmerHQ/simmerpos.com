@@ -23,6 +23,50 @@ include_in_header: true
   -->
 
   <div class="changelog-item">
+    <div class="date">December 2026</div>
+    <ul>
+      <li>
+        <strong>POS performance &amp; reliability:</strong>
+        The POS extensions now start faster and load screens more smoothly.
+      </li>
+      <li>
+        <strong>Quick Service stability:</strong>
+        Fixed an Android crash when navigating backward, along with duplicate screen renders and the "Add to Cart" button being blocked while an item was adding.
+      </li>
+      <li>
+        <strong>Auto-send for online orders:</strong>
+        Shops using <b>Auto send → On cart</b> now have online orders sent to the kitchen automatically, just like <b>On payment</b>. Only tickets created after the setting was enabled are sent, so older tickets aren't re-sent in bulk.
+      </li>
+      <li>
+        <strong>Online store opening hours fix:</strong>
+        Opening hours are now only checked for Simmer pickup orders, so normal shipping products and mixed carts are no longer blocked from checkout.
+      </li>
+    </ul>
+  </div>
+
+  <div class="changelog-item">
+    <div class="date">November 2026</div>
+    <ul>
+      <li class="feature-release">
+        <strong>⭐️ Highlight Modifiers 🚀</strong><br><br>
+        Each modifier can now be marked as highlighted in the modifier block settings, so important options stand out on the POS, kitchen displays and printed tickets.
+      </li>
+      <li>
+        <strong>Staff ID on tickets and displays:</strong>
+        Kitchen displays and printed tickets can now show the ID of the staff member who created the ticket.
+      </li>
+      <li>
+        <strong>Hide ticket sequence numbers:</strong>
+        Added an option to hide sequence numbers on printed tickets.
+      </li>
+      <li>
+        <strong>Checkout validation fixes:</strong>
+        B2B orders and zero-cost line items in Quick Service are no longer incorrectly blocked by cart validation.
+      </li>
+    </ul>
+  </div>
+
+  <div class="changelog-item">
     <div class="date">October 2026</div>
     <ul>
       <li class="feature-release">
