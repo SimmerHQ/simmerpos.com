@@ -30,6 +30,26 @@ include_in_header: true
         The POS extensions now start faster and load screens more smoothly.
       </li>
       <li>
+        <strong>Faster cart functions:</strong>
+        Reworked how modifiers are calculated and applied to carts, making cart updates quicker for large and heavily modified orders.
+      </li>
+      <li>
+        <strong>Refreshed POS list screens:</strong>
+        Search, tickets, ticket line items and cart lists now use Shopify&#39;s native POS list component, with smoother scrolling, pagination for large ticket lists and more consistent tablet layouts.
+      </li>
+      <li>
+        <strong>Quick Add quantities (Preview):</strong>
+        In the Preview channel of the POS, Quick Add on a product grid tile now lets you choose a quantity with a stepper before adding the item to the cart. Your feedback is very welcome!
+      </li>
+      <li>
+        <strong>Checkout &amp; payment reliability:</strong>
+        The Pay screen now stays open when a ticket fails to send or print, so staff can retry instead of losing the order. Fixed service charges hanging around after midnight, and stopped <b>Load more</b> results from being overwritten during catalogue refreshes.
+      </li>
+      <li>
+        <strong>Shopify connection security:</strong>
+        Simmer now uses short-lived Shopify access tokens that refresh automatically, keeping your store connection more secure.
+      </li>
+      <li>
         <strong>Quick Service stability:</strong>
         Fixed an Android crash when navigating backward, along with duplicate screen renders and the "Add to Cart" button being blocked while an item was adding.
       </li>
@@ -58,6 +78,10 @@ include_in_header: true
       <li>
         <strong>Hide ticket sequence numbers:</strong>
         Added an option to hide sequence numbers on printed tickets.
+      </li>
+      <li>
+        <strong>Printer text sizing:</strong>
+        Fixed issues where ticket text could print at the wrong size.
       </li>
       <li>
         <strong>Checkout validation fixes:</strong>
